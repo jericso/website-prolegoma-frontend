@@ -19,6 +19,8 @@ const CountriesLine = ({
     if (eventKey === '1.1') window.open('https://dev.2200aldrich.com', '_1-1');
     else if (eventKey === '1.2') {
       window.open('https://chat.prolegoma.com', '_1-2');
+    } else if (eventKey === '1.3') {
+      window.open('https://raglab.prolegoma.com', '_1-3');
     } else if (eventKey === '2') {
       onAboutClick();
     } else if (eventKey === '3') {
@@ -70,11 +72,10 @@ const CountriesLine = ({
                 <Nav onSelect={handleSelect}>
                   <NavDropdown title="Projects" id="nav-dropdown">
                     <NavDropdown.Item eventKey="1.1">
-                      2200 Aldrich Avenue South
+                      2200 Aldrich
                     </NavDropdown.Item>
-                    <NavDropdown.Item eventKey="1.2">
-                      Prolegoma Chat
-                    </NavDropdown.Item>
+                    <NavDropdown.Item eventKey="1.2">Chat</NavDropdown.Item>
+                    <NavDropdown.Item eventKey="1.3">RAG Lab</NavDropdown.Item>
                   </NavDropdown>
                   <Nav.Item>
                     <Nav.Link eventKey="2">About</Nav.Link>

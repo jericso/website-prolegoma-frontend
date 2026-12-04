@@ -5,8 +5,9 @@ import { countryKey, countryName, flagAlt, flagUrl } from '../utils/country';
 const FLAG_COUNT = 11;
 
 const PROJECTS = [
-  { title: '2200 Aldrich Avenue South', url: 'https://dev.2200aldrich.com' },
-  { title: 'Prolegoma Chat', url: 'https://chat.prolegoma.com' },
+  { title: '2200 Aldrich', url: 'https://dev.2200aldrich.com' },
+  { title: 'Chat', url: 'https://chat.prolegoma.com' },
+  { title: 'RAG Lab', url: 'https://raglab.prolegoma.com' },
 ];
 
 const MobileLayout = ({
