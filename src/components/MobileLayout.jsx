@@ -62,7 +62,7 @@ const MobileLayout = ({
         <button type="button" className="image-button" onClick={onLogoClick}>
           <img
             className="flag-logo-mobile"
-            src="/logo.svg"
+            src="/logo.svg?v=2"
             alt="Prolegoma"
             title="Refresh flags"
           />

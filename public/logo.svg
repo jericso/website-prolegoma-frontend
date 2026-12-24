@@ -1,24 +1,59 @@
-<?xml version="1.0" encoding="iso-8859-1"?>
-<!-- Generator: Adobe Illustrator 23.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Soild" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 495.994 469.205" style="enable-background:new 0 0 495.994 469.205;" xml:space="preserve">
-<path d="M495.959,454.072c-0.406-4.394-4.288-7.628-8.696-7.229c-0.312,0.027-31.047,2.608-49.643-13.817
-	c-1.275-1.125-2.817-1.762-4.399-1.937c-2.796-17.854-10.155-53.2-28.019-88.939c-27.639-55.297-69.521-89.049-122.315-99.149
-	v-19.215H467.5c4.418,0,8-3.582,8-8V35.816c0-4.418-3.582-8-8-8H282.887v-1.055C282.887,12.005,270.882,0,256.126,0
-	c-14.756,0-26.761,12.005-26.761,26.762v213.895C168.879,246.508,121.219,281.291,90.8,342.15
-	c-17.861,35.734-25.221,71.075-28.018,88.931c-1.581,0.177-3.123,0.817-4.4,1.945C39.785,449.453,9.05,446.874,8.754,446.845
-	c-4.386-0.396-8.301,2.813-8.718,7.212c-0.416,4.398,2.813,8.302,7.212,8.718c1.418,0.132,32.635,2.857,56.189-13.428
-	c5.055,3.909,13.388,9.352,24.089,12.771c15.516,4.954,38.822,6.488,64.254-12.432c7.949,7.01,23.976,18.405,45.041,19.43
-	c17.653,0.854,34.837-5.651,51.18-19.365c15.391,12.915,31.529,19.44,48.098,19.44c17.615,0.365,33.704-5.939,48.123-19.505
-	c25.432,18.92,48.74,17.388,64.254,12.432c10.701-3.419,19.034-8.861,24.089-12.771c23.554,16.286,54.771,13.562,56.189,13.428
-	C493.147,462.358,496.366,458.466,495.959,454.072z M459.5,43.816v152.679L333.872,43.816H459.5z M282.887,92.679l94.713,115.107
-	h-94.713V92.679z M245.365,26.762c0-5.934,4.827-10.762,10.761-10.762c5.934,0,10.761,4.828,10.761,10.762v213.915l-21.521-0.87
-	V26.762z M158.352,433.785c-2.882-3.329-7.915-3.701-11.257-0.834c-30.089,25.823-56.51,15.329-69.402,6.971
-	c1.685-12.92,8.075-51.921,27.417-90.619c2.416-4.834,4.948-9.46,7.571-13.923c13.565,13.758,45.203,50.346,72.194,115.376
-	C168.878,445.58,158.468,433.917,158.352,433.785z M348.906,432.951c-3.343-2.869-8.375-2.494-11.257,0.834
-	c-0.158,0.182-16.038,18.22-39.247,19.349c-5.693,0.284-11.394-0.5-17.075-2.333c-20.479-64.626-49.428-111.434-70.305-139.497
-	c-14.064-18.904-26.303-31.958-33.947-39.464c20.898-10.686,44.566-16.075,70.926-16.075c15.9,0,30.824,1.956,44.752,5.854
-	c-10.531,8.868-15.952,22.831-15.314,39.653c0.635,16.751,7.289,34.579,18.738,50.199c11.448,15.62,26.445,27.333,42.228,32.981
-	c6.825,2.443,13.48,3.655,19.778,3.655c9.271-0.001,17.765-2.629,24.857-7.828c6.204-4.547,10.839-10.784,13.778-18.215
-	c14.724,34.146,19.975,66.346,21.485,77.859C405.4,448.288,378.987,458.767,348.906,432.951z"/>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" fill="none">
+  <defs>
+    <!-- Antique Woodcut / Copperplate Ink Texture -->
+    <filter id="antiqueWoodcut" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.085" numOctaves="3" seed="21" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="flagClip">
+      <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z"/>
+    </clipPath>
+    <clipPath id="waterClip">
+      <path d="M0 0H120V100C112 100 108 94 100 94C92 94 88 100 80 100C72 100 68 94 60 94C52 94 48 100 40 100C32 100 28 94 20 94C12 94 8 100 0 100V0Z"/>
+    </clipPath>
+    <clipPath id="buoyDome">
+      <path d="M22 104C22 75.595 40.595 54 60 54C79.405 54 98 75.595 98 104H22Z"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#antiqueWoodcut)">
+    <!-- Turned Nautical Masthead Acorn/Ball Finial & Wooden Spar -->
+    <circle cx="60" cy="8.5" r="3.5" fill="#1c1917"/>
+    <path d="M55.5 13.5H64.5" stroke="#1c1917" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M58 14L56.2 56H63.8L62 14H58Z" fill="#1c1917"/>
+    <!-- Woodgrain / Engraving lines on spar -->
+    <path d="M59.5 22V48" stroke="#faf6ee" stroke-width="0.9" stroke-dasharray="6 4" opacity="0.65"/>
+
+    <!-- Waving Diver-Down Flag with Antique Engraved Shading -->
+    <g clip-path="url(#flagClip)">
+      <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z" fill="#faf6ee"/>
+      <!-- Engraved horizontal woodcut shading lines -->
+      <path d="M66 22H106M66 27H106M66 32H106M66 37H106M66 42H106" stroke="#1c1917" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.38"/>
+      <!-- Bold Curved Diagonal Stripe -->
+      <path d="M65 16C78 21 93 36 107 47" stroke="#1c1917" stroke-width="11" stroke-linecap="square"/>
+    </g>
+    <path d="M64 16C75 11 97 21 108 15V47C97 53 75 43 64 48V16Z" stroke="#1c1917" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Buoy Clipped at Waterline with Heavy Antique Woodcut Hatching -->
+    <g clip-path="url(#waterClip)">
+      <g clip-path="url(#buoyDome)">
+        <rect x="20" y="52" width="80" height="54" fill="#faf6ee"/>
+        <!-- Classic Diagonal Band & Buoy Circle -->
+        <path d="M32 54L56 104H72L48 54H32Z" fill="#1c1917"/>
+        <circle cx="82" cy="74" r="10.5" fill="#1c1917"/>
+        <!-- Dense Antique Cross-Hatching along Left Shadow Side -->
+        <path d="M31 63L37 69M29 69L37 77M27 75L37 85M25 81L37 93M24 88L35 99M23 94L30 101" stroke="#1c1917" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M34 65L27 72M36 72L25 83M37 80L24 93M36 89L27 98" stroke="#1c1917" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/>
+        <!-- Right Rim Shading Hatching -->
+        <path d="M89 62L93 66M92 69L96 73M93 77L97 81M92 85L96 89M90 92L95 97" stroke="#1c1917" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      <!-- Double-line antique engraved rim effect -->
+      <path d="M22 104C22 75.595 40.595 54 60 54C79.405 54 98 75.595 98 104" stroke="#1c1917" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Antique Charted Treasure-Map Waterlines -->
+    <path d="M10 97C14 94 16 94 20 94C28 94 32 100 40 100C48 100 52 94 60 94C68 94 72 100 80 100C88 100 92 94 100 94C104 94 106 94 110 97" stroke="#1c1917" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 5.5"/>
+    <path d="M16 108C20 105 22 105 26 105C34 105 38 111 46 111C54 111 58 105 66 105C74 105 78 111 86 111C92 111 96 107 104 106" stroke="#1c1917" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+    <path d="M28 116C34 114.5 38 117 44 117C52 117 56 114 64 114C72 114 76 116.5 84 116.5C88 116.5 91 115.5 94 115" stroke="#1c1917" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3.5 5" opacity="0.8"/>
+  </g>
 </svg>

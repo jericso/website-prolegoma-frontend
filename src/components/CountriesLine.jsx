@@ -51,7 +51,7 @@ const CountriesLine = ({
         elements.push(
           <ClickableImageElement
             key={countryKey(country)}
-            srcValue={'/logo.svg'}
+            srcValue={'/logo.svg?v=2'}
             elementClass={'flag-cell-logo'}
             imageClass={'flag-logo'}
             hoverClass={'flag-grow'}
