@@ -69,7 +69,7 @@
     url('/logo.svg?v=2');
   background-size: 65% auto;
   background-repeat: no-repeat;
-  background-position: right 20% bottom 90%;
+  background-position: right 5% bottom 10%;
 }
 
 .reading-text {

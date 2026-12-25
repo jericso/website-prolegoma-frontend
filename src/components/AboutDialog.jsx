@@ -46,8 +46,8 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
             rel="noopener noreferrer"
           >
             REST Countries
-          </a>
-          . Pick one to try it.
+          </a>{' '}
+          and maps from the Google Maps JavaScript API. Pick one to try it.
         </p>
       </Modal.Body>
       <Modal.Footer>
