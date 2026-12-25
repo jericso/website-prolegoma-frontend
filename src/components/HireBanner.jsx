@@ -4,7 +4,10 @@ import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
 const HireBanner = ({ onAboutClick }) => (
   <aside className="hire-banner">
     <p className="hire-banner-text reading-text">
-      <strong>Full-Stack &amp; Backend Engineer</strong>
+      <strong>
+        <span className="hire-banner-cap">F</span>ull-Stack &amp; Backend
+        Engineer
+      </strong>
       <br />
       (React &bull; Node.js &bull; PostgreSQL)
     </p>

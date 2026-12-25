@@ -1,3 +1,8 @@
+/* Without a width, Firefox shrinks the row and its percentage-sized flags. */
+.flag-row {
+  width: 100%;
+}
+
 .flag {
   width: 80%;
 }
@@ -39,7 +44,7 @@
 .prolegoma-heading {
   width: 14.25%;
   text-align: right;
-  vertical-align: center;
+  vertical-align: middle;
   font-size: 2em;
   font-weight: bold;
 }
@@ -163,7 +168,7 @@
 
 /* Two-line drop cap: top level with the first line's capitals, base on the
    second line's baseline. Sized for the 1.5 line-height above. */
-.hire-banner-text::first-letter {
+.hire-banner-cap {
   float: left;
   margin-right: 6px;
   font-size: 3.27em;

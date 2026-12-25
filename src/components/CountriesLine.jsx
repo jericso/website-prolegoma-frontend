@@ -114,7 +114,7 @@ const CountriesLine = ({
   };
 
   return (
-    <table>
+    <table className="flag-row">
       <tbody>
         <tr>{renderFlags()}</tr>
       </tbody>
