@@ -1,23 +1,49 @@
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
+import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
 
-const AboutDialog = ({ showAbout, onClose }) => {
+const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
   return (
     <Modal show={showAbout} onHide={onClose}>
       <Modal.Header closeButton>
-        <Modal.Title className="fw-bold">Prolegoma</Modal.Title>
+        <Modal.Title className="fw-bold">Prolegoma&trade;</Modal.Title>
       </Modal.Header>
       <Modal.Body className="prolegoma-about-body reading-text">
-        <p>I&apos;m a full-stack developer focused on information management.</p>
-        <p>I deliver practical, quality solutions to meet client needs.</p>
         <p>
-          From integrations to complete systems, I&apos;d be glad to help with
-          your data.
+          I&apos;m a Full-Stack &amp; Backend Systems Engineer (React, Node.js,
+          PostgreSQL), available 10&ndash;20 hrs/week for part-time 1099 contracts
+          (Minneapolis / Remote US).
         </p>
+        <p className="mb-2">Two flagship systems:</p>
+        <ul className="mb-0">
+          <li className="mb-2">
+            <a href={ALDRICH_URL} target="_blank" rel="noopener noreferrer">
+              2200 Aldrich
+            </a>
+            : Live hardware RTSP-to-Web streaming via MediaMTX, an isolated
+            Nginx reverse-proxy server block, and a Node.js 48-hour rolling
+            video archive.
+          </li>
+          <li>
+            <a
+              href={RAG_EXPLORER_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              War and Peace RAG Explorer
+            </a>
+            : Chunked ~566k-word semantic search, interactive Minard 1812
+            campaign map hotspots, and SSE token streaming with verifiable
+            source citations.
+          </li>
+        </ul>
       </Modal.Body>
       <Modal.Footer>
-        <Button variant="dark" onClick={onClose}>
+        <Button variant="outline-dark" onClick={onClose}>
           Close
+        </Button>
+        <Button variant="dark" onClick={onContactClick}>
+          Contact / Hire
         </Button>
       </Modal.Footer>
     </Modal>

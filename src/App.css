@@ -133,3 +133,56 @@
   text-align: center;
   padding: 0 16px;
 }
+
+.hire-banner {
+  padding: 14px 20px 18px;
+  /* The logo's cream (#faf6ee), fading out behind the buttons, and ink. */
+  background-image: linear-gradient(
+    rgba(250, 246, 238, 0.8) 15%,
+    rgba(250, 246, 238, 0.35) 55%
+  );
+  color: #1c1917;
+}
+
+.hire-banner-text,
+.hire-banner-availability {
+  margin-bottom: 10px;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+.hire-banner-availability {
+  margin-bottom: 22px;
+}
+
+/* Two-line drop cap: top level with the first line's capitals, base on the
+   second line's baseline. Sized for the 1.5 line-height above. */
+.hire-banner-text::first-letter {
+  float: left;
+  margin-right: 6px;
+  font-size: 3.27em;
+  line-height: 0.91;
+}
+
+.hire-banner-links {
+  display: grid;
+  gap: 8px;
+}
+
+.hire-banner-links .btn {
+  --bs-btn-font-size: 0.875rem;
+}
+
+.hire-banner-mobile {
+  padding: 0 16px 16px;
+}
+
+/* Between the menu and the logo, right-aligned with the directions text.
+   The negative margin lets it extend over the empty cells of the next row,
+   whose height is at least 50px of padding plus a 2:1 flag. */
+.prolegoma-navigation .hire-banner {
+  position: relative;
+  z-index: 1;
+  max-width: 400px;
+  margin: 0 0 calc(-50px - 4.15vw) auto;
+}

@@ -12,7 +12,7 @@
     "deploy-local": "rm -rf /var/www/localhost/html/* && cp -r dist/* /var/www/localhost/html",
     "deploy-dev": "ssh jericso@dev.prolegoma.com \"rm -rf /var/www/dev.prolegoma.com/html/*\" && scp -r dist/* jericso@dev.prolegoma.com:/var/www/dev.prolegoma.com/html",
     "deploy-local:full": "npm run build:ui && npm run deploy-local",
-    "deploy-dev:full": "npm run build:ui && npm run deploy-dev"
+    "deploy-dev:full": "VITE_SITE_URL=https://dev.prolegoma.com npm run build:ui && npm run deploy-dev"
   },
   "dependencies": {
     "axios": "^1.13.5",

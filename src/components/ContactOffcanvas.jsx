@@ -95,7 +95,7 @@ const ContactOffcanvas = ({ showContact, onClose }) => {
       className="prolegoma-offcanvas"
     >
       <Offcanvas.Header closeButton>
-        <Offcanvas.Title>Contact Us</Offcanvas.Title>
+        <Offcanvas.Title>Contact / Hire</Offcanvas.Title>
       </Offcanvas.Header>
       <Offcanvas.Body>
         {status && (

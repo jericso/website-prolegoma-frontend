@@ -48,6 +48,10 @@ const App = () => {
   const handleShowAbout = () => setShowAbout(true);
   const handleCloseContact = () => setShowContact(false);
   const handleShowContact = () => setShowContact(true);
+  const handleHireClick = () => {
+    handleCloseAbout();
+    handleShowContact();
+  };
   const handleCloseCountry = () => setShowCountry(false);
   const handleShowCountry = () => setShowCountry(true);
 
@@ -125,7 +129,11 @@ const App = () => {
           showCountry={showCountry}
           onClose={() => handleCloseCountry()}
         />
-        <AboutDialog showAbout={showAbout} onClose={() => handleCloseAbout()} />
+        <AboutDialog
+          showAbout={showAbout}
+          onClose={() => handleCloseAbout()}
+          onContactClick={() => handleHireClick()}
+        />
         <ContactOffcanvas
           showContact={showContact}
           onClose={() => handleCloseContact()}
@@ -148,7 +156,11 @@ const App = () => {
           showCountry={showCountry}
           onClose={handleCloseCountry}
         />
-        <AboutDialog showAbout={showAbout} onClose={handleCloseAbout} />
+        <AboutDialog
+          showAbout={showAbout}
+          onClose={handleCloseAbout}
+          onContactClick={handleHireClick}
+        />
         <ContactOffcanvas
           showContact={showContact}
           onClose={handleCloseContact}
@@ -159,7 +171,9 @@ const App = () => {
   } else if (error) {
     return (
       <div className="app-status" role="alert">
-        <p className="reading-text">Sorry, we couldn&apos;t load the countries.</p>
+        <p className="reading-text">
+          Sorry, we couldn&apos;t load the countries.
+        </p>
         <Button variant="dark" onClick={handleRetry}>
           Try again
         </Button>

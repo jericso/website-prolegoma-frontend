@@ -1,13 +1,14 @@
 import Nav from 'react-bootstrap/Nav';
 import NavDropdown from 'react-bootstrap/NavDropdown';
+import HireBanner from './HireBanner';
 import { countryKey, countryName, flagAlt, flagUrl } from '../utils/country';
+import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
 
 const FLAG_COUNT = 11;
 
 const PROJECTS = [
-  { title: '2200 Aldrich', url: 'https://dev.2200aldrich.com' },
-  { title: 'Chat', url: 'https://chat.prolegoma.com' },
-  { title: 'RAG Lab', url: 'https://raglab.prolegoma.com' },
+  { title: '2200 Aldrich', url: ALDRICH_URL },
+  { title: 'War and Peace RAG Explorer', url: RAG_EXPLORER_URL },
 ];
 
 const MobileLayout = ({
@@ -67,6 +68,9 @@ const MobileLayout = ({
             title="Refresh flags"
           />
         </button>
+      </div>
+      <div className="hire-banner-mobile">
+        <HireBanner onAboutClick={onAboutClick} />
       </div>
       <p className="prolegoma-directions-mobile reading-text">
         Tap a flag for data on the country. Tap our logo for new flags.
