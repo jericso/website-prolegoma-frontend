@@ -30,11 +30,11 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              War and Peace RAG Explorer
+              Minard&apos;s War and Peace
             </a>
-            : Chunked ~566k-word semantic search, interactive Minard 1812
-            campaign map hotspots, and SSE token streaming with verifiable
-            source citations.
+            : RAG explorer with semantic search over the ~566k-word novel,
+            interactive Minard 1812 campaign map hotspots, and SSE token
+            streaming with verifiable source citations.
           </li>
         </ul>
         <p className="mb-0">

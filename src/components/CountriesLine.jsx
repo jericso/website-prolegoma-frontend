@@ -75,7 +75,7 @@ const CountriesLine = ({
                       2200 Aldrich
                     </NavDropdown.Item>
                     <NavDropdown.Item eventKey="1.2">
-                      War and Peace RAG Explorer
+                      Minard&apos;s War and Peace
                     </NavDropdown.Item>
                   </NavDropdown>
                   <Nav.Item>

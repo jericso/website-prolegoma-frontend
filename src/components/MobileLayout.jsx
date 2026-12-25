@@ -9,7 +9,7 @@ const FLAG_COUNT = 11;
 
 const PROJECTS = [
   { title: '2200 Aldrich', url: ALDRICH_URL },
-  { title: 'War and Peace RAG Explorer', url: RAG_EXPLORER_URL },
+  { title: "Minard's War and Peace", url: RAG_EXPLORER_URL },
 ];
 
 const MobileLayout = ({

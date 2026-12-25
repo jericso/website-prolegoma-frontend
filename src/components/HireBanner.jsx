@@ -31,7 +31,7 @@ const HireBanner = ({ onAboutClick }) => (
         target="_blank"
         rel="noopener noreferrer"
       >
-        War and Peace RAG Explorer
+        Minard&apos;s War and Peace
       </Button>
       <Button variant="dark" size="sm" onClick={onAboutClick}>
         About / Hire
