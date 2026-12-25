@@ -1,5 +1,4 @@
 import { useState, useEffect, useCallback } from 'react';
-import Button from 'react-bootstrap/Button';
 import CountriesLine from './components/CountriesLine';
 import MobileLayout from './components/MobileLayout';
 import AboutDialog from './components/AboutDialog';
@@ -55,15 +54,10 @@ const App = () => {
   const handleCloseCountry = () => setShowCountry(false);
   const handleShowCountry = () => setShowCountry(true);
 
-  let copyright = (
-    <footer className="copyright-footer">
-      &copy; Copyright {new Date().getFullYear()} Prolegoma.com
-    </footer>
-  );
-
+  let content;
   if (countries && device !== 'Mobile') {
-    return (
-      <div>
+    content = (
+      <>
         <CountriesLine
           countries={countries}
           offset={0}
@@ -124,65 +118,45 @@ const App = () => {
           onAboutClick={() => handleShowAbout()}
           onContactClick={() => handleShowContact()}
         />
-        <CountryDialog
-          country={selectedCountry}
-          showCountry={showCountry}
-          onClose={() => handleCloseCountry()}
-        />
-        <AboutDialog
-          showAbout={showAbout}
-          onClose={() => handleCloseAbout()}
-          onContactClick={() => handleHireClick()}
-        />
-        <ContactOffcanvas
-          showContact={showContact}
-          onClose={() => handleCloseContact()}
-        />
-        {copyright}
-      </div>
+      </>
     );
-  } else if (countries && device === 'Mobile') {
-    return (
-      <div>
-        <MobileLayout
-          countries={countries}
-          onCountryClick={handleCountryClick}
-          onLogoClick={handleLogoClick}
-          onAboutClick={handleShowAbout}
-          onContactClick={handleShowContact}
-        />
-        <CountryDialog
-          country={selectedCountry}
-          showCountry={showCountry}
-          onClose={handleCloseCountry}
-        />
-        <AboutDialog
-          showAbout={showAbout}
-          onClose={handleCloseAbout}
-          onContactClick={handleHireClick}
-        />
-        <ContactOffcanvas
-          showContact={showContact}
-          onClose={handleCloseContact}
-        />
-        {copyright}
-      </div>
+  } else if (countries || error) {
+    // Without countries, this still shows the menu, banner and a retry button.
+    content = (
+      <MobileLayout
+        countries={countries}
+        onCountryClick={handleCountryClick}
+        onLogoClick={handleLogoClick}
+        onAboutClick={handleShowAbout}
+        onContactClick={handleShowContact}
+        onRetry={handleRetry}
+      />
     );
-  } else if (error) {
-    return (
-      <div className="app-status" role="alert">
-        <p className="reading-text">
-          Sorry, we couldn&apos;t load the countries.
-        </p>
-        <Button variant="dark" onClick={handleRetry}>
-          Try again
-        </Button>
+  } else {
+    content = (
+      <div className="app-status reading-text" role="status">
+        Loading&hellip;
       </div>
     );
   }
+
   return (
-    <div className="app-status reading-text" role="status">
-      Loading&hellip;
+    <div>
+      {content}
+      <CountryDialog
+        country={selectedCountry}
+        showCountry={showCountry}
+        onClose={handleCloseCountry}
+      />
+      <AboutDialog
+        showAbout={showAbout}
+        onClose={handleCloseAbout}
+        onContactClick={handleHireClick}
+      />
+      <ContactOffcanvas showContact={showContact} onClose={handleCloseContact} />
+      <footer className="copyright-footer">
+        &copy; Copyright {new Date().getFullYear()} Prolegoma.com
+      </footer>
     </div>
   );
 };

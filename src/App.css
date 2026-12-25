@@ -85,6 +85,12 @@
   cursor: pointer;
 }
 
+/* Wide screens use this layout only when the flags fail to load. */
+.layout-mobile {
+  max-width: 767.98px;
+  margin: 0 auto;
+}
+
 .prolegoma-heading-mobile {
   font-size: 2em;
   font-weight: bold;

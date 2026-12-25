@@ -1,3 +1,4 @@
+import Button from 'react-bootstrap/Button';
 import Nav from 'react-bootstrap/Nav';
 import NavDropdown from 'react-bootstrap/NavDropdown';
 import HireBanner from './HireBanner';
@@ -17,6 +18,7 @@ const MobileLayout = ({
   onLogoClick,
   onAboutClick,
   onContactClick,
+  onRetry,
 }) => {
   const renderLinks = (links) =>
     links.map(({ title, url }) => (
@@ -31,7 +33,7 @@ const MobileLayout = ({
     ));
 
   return (
-    <>
+    <div className="layout-mobile">
       <header className="prolegoma-heading-mobile">Prolegoma</header>
       <Nav className="prolegoma-nav-mobile">
         <NavDropdown title="Projects" id="nav-projects-mobile">
@@ -44,38 +46,51 @@ const MobileLayout = ({
           Contact
         </Nav.Link>
       </Nav>
-      <div className="flag-grid-mobile">
-        {countries.slice(0, FLAG_COUNT).map((country) => (
-          <button
-            key={countryKey(country)}
-            type="button"
-            className="image-button"
-            onClick={() => onCountryClick(country)}
-          >
+      {countries ? (
+        <div className="flag-grid-mobile">
+          {countries.slice(0, FLAG_COUNT).map((country) => (
+            <button
+              key={countryKey(country)}
+              type="button"
+              className="image-button"
+              onClick={() => onCountryClick(country)}
+            >
+              <img
+                className="flag-mobile"
+                src={flagUrl(country)}
+                alt={flagAlt(country)}
+                title={countryName(country)}
+              />
+            </button>
+          ))}
+          <button type="button" className="image-button" onClick={onLogoClick}>
             <img
-              className="flag-mobile"
-              src={flagUrl(country)}
-              alt={flagAlt(country)}
-              title={countryName(country)}
+              className="flag-logo-mobile"
+              src="/logo.svg?v=2"
+              alt="Prolegoma"
+              title="Refresh flags"
             />
           </button>
-        ))}
-        <button type="button" className="image-button" onClick={onLogoClick}>
-          <img
-            className="flag-logo-mobile"
-            src="/logo.svg?v=2"
-            alt="Prolegoma"
-            title="Refresh flags"
-          />
-        </button>
-      </div>
+        </div>
+      ) : (
+        <div className="app-status" role="alert">
+          <p className="reading-text">
+            Sorry, we couldn&apos;t load the countries.
+          </p>
+          <Button variant="dark" onClick={onRetry}>
+            Try again
+          </Button>
+        </div>
+      )}
       <div className="hire-banner-mobile">
         <HireBanner onAboutClick={onAboutClick} />
       </div>
-      <p className="prolegoma-directions-mobile reading-text">
-        Tap a flag for data on the country. Tap our logo for new flags.
-      </p>
-    </>
+      {countries && (
+        <p className="prolegoma-directions-mobile reading-text">
+          Tap a flag for data on the country. Tap our logo for new flags.
+        </p>
+      )}
+    </div>
   );
 };
 
