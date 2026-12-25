@@ -15,7 +15,7 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
           (Minneapolis / Remote US).
         </p>
         <p className="mb-2">Two flagship systems:</p>
-        <ul className="mb-0">
+        <ul>
           <li className="mb-2">
             <a href={ALDRICH_URL} target="_blank" rel="noopener noreferrer">
               2200 Aldrich
@@ -37,6 +37,18 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
             source citations.
           </li>
         </ul>
+        <p className="mb-0">
+          The flags on this page are a small demo too: a React front end on my
+          own Node.js API, with country data and flag images from{' '}
+          <a
+            href="https://restcountries.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            REST Countries
+          </a>
+          . Pick one to try it.
+        </p>
       </Modal.Body>
       <Modal.Footer>
         <Button variant="outline-dark" onClick={onClose}>
