@@ -142,6 +142,31 @@ const HomePage = () => {
           </ol>
         </section>
 
+        <section className="home-wrap home-review">
+          <h2>Start with a free data review</h2>
+          <p>
+            Send me a sample of the spreadsheet or form you&apos;re struggling
+            with, with any private details removed. I&apos;ll send back a simple
+            diagram of how your data fits together and what I&apos;d build
+            first. No cost and no obligation. Tell me about it in the form, or
+            email the file to{' '}
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+          </p>
+          <p>
+            I&apos;m opening a few spots at a reduced rate in exchange for a
+            testimonial.
+          </p>
+          <div className="home-actions">
+            <button
+              type="button"
+              className="home-button home-button-dark"
+              onClick={openContact}
+            >
+              Ask for a free review
+            </button>
+          </div>
+        </section>
+
         <section id="about" className="home-wrap home-about">
           <h2>Who you&apos;d be working with</h2>
           <p>

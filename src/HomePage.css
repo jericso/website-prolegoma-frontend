@@ -351,6 +351,20 @@
   line-height: 1.25;
 }
 
+.home-review {
+  padding-top: 80px;
+}
+
+.home-review p {
+  max-width: 680px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.home-review .home-actions {
+  margin-top: 32px;
+}
+
 .home-about {
   padding-top: 80px;
   padding-bottom: 80px;
