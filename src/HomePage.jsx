@@ -18,7 +18,7 @@ import './App.css';
 import './HomePage.css';
 
 // Set this once the mailbox receives mail. While empty, no address is shown.
-const CONTACT_EMAIL = '';
+const CONTACT_EMAIL = 'jasonlloyd@prolegoma.com';
 
 const STEPS = [
   {
@@ -101,7 +101,7 @@ const HomePage = () => {
             <ProjectCard
               title="2200 Aldrich"
               image={aldrichImage}
-              imageAlt="Live camera view of a snowy Minneapolis intersection at night"
+              imageAlt="Live camera view of a snowy Minneapolis intersection at midday"
               tech="Node.js, MediaMTX, RTSP, Nginx"
               url={ALDRICH_URL}
               target={ALDRICH_TARGET}
