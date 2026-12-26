@@ -1,4 +1,4 @@
-export const ALDRICH_URL = 'https://dev.2200aldrich.com';
+export const ALDRICH_URL = 'https://2200aldrich.prolegoma.com';
 export const RAG_EXPLORER_URL = 'https://minard.prolegoma.com/';
 
 const GITHUB_URL = 'https://github.com/jericso';
