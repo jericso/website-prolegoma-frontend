@@ -333,11 +333,22 @@
 
 .home-how ol {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 32px;
   margin: 32px 0 0;
   padding: 0;
   list-style: none;
+}
+
+@media (min-width: 600px) {
+  .home-how ol {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 901px) {
+  .home-how ol {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 .home-how li {

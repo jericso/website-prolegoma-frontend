@@ -77,7 +77,7 @@ const HomePage = () => {
               >
                 Contact me
               </button>
-              <a href="#projects">See the projects</a>
+              <a href="#review">Get a free data review</a>
             </div>
             <p className="home-availability">
               Available 10&ndash;20 hours a week for 1099 contracts, in
@@ -142,7 +142,7 @@ const HomePage = () => {
           </ol>
         </section>
 
-        <section className="home-wrap home-review">
+        <section id="review" className="home-wrap home-review">
           <h2>Start with a free data review</h2>
           <p>
             Send me a sample of the spreadsheet or form you&apos;re struggling
