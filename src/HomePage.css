@@ -1,0 +1,399 @@
+.home {
+  --ink: #1c1917;
+  --mono: 'Courier Prime', 'Courier New', Courier, monospace;
+  background: white;
+  color: var(--ink);
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.home p {
+  margin: 0;
+}
+
+.home h1,
+.home h2,
+.home h3 {
+  margin: 0;
+  font-family: var(--mono);
+  font-weight: 700;
+}
+
+.home h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.home h2 {
+  font-size: 34px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.home h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.home a {
+  color: #0b4f71;
+}
+
+.home a:hover {
+  color: var(--ink);
+}
+
+.home a:focus-visible,
+.home button:focus-visible {
+  outline: 3px solid #0b4f71;
+  outline-offset: 3px;
+}
+
+.home-wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.home-top {
+  background: linear-gradient(white, lightblue);
+}
+
+.home-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 32px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  font-family: var(--mono);
+}
+
+.home a.home-brand {
+  padding: 6px 0;
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+
+.home-nav a {
+  padding: 10px 0;
+  color: var(--ink);
+}
+
+.home-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 48px;
+  padding-top: 48px;
+}
+
+.home-hero-text {
+  flex: 1 1 540px;
+  min-width: 0;
+  max-width: 690px;
+  padding-bottom: 72px;
+}
+
+.home .home-intro {
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+.home .home-lead {
+  max-width: 560px;
+  margin-top: 24px;
+  font-size: 21px;
+}
+
+.home .home-availability {
+  margin-top: 28px;
+  color: #37474f;
+  font-size: 17px;
+}
+
+/* The buoy floats on the line between the blue and the white. */
+.home-logo {
+  position: relative;
+  flex: 0 1 auto;
+  width: 330px;
+  max-width: 72%;
+  height: auto;
+  margin: 0 auto -26px;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  font-family: var(--mono);
+}
+
+.home-hero .home-actions {
+  margin-top: 32px;
+}
+
+.home-hero .home-actions a {
+  color: var(--ink);
+}
+
+.home .home-button {
+  display: inline-block;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1.5px solid var(--ink);
+  border-radius: 5px;
+  background: white;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 17px;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home .home-button-outline:hover {
+  background: #e4f1f6;
+}
+
+.home .home-button-dark {
+  padding: 13px 24px;
+  background: var(--ink);
+  color: white;
+}
+
+.home .home-button-dark:hover {
+  background: #3d3733;
+}
+
+.home .home-button-light {
+  padding: 13px 24px;
+  border-color: #d5e9f1;
+  background: #d5e9f1;
+}
+
+.home .home-button-light:hover {
+  background: white;
+}
+
+.home-projects {
+  padding-top: 80px;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 48px 40px;
+  margin-top: 32px;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--ink);
+  border-radius: 5px;
+}
+
+.home-card h3 {
+  margin: 24px 0 8px;
+}
+
+.home .home-tech {
+  margin: 12px 0 20px;
+  color: #45535a;
+  font-family: var(--mono);
+  font-size: 16px;
+}
+
+.home-card-actions {
+  margin-top: auto;
+}
+
+.flag-strip {
+  margin-top: 64px;
+  padding: 28px 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+.flag-strip-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 40px;
+  margin-bottom: 24px;
+}
+
+.flag-strip-text {
+  flex: 1 1 380px;
+  min-width: 0;
+}
+
+.flag-strip h3 {
+  margin-bottom: 6px;
+  font-size: 22px;
+}
+
+.flag-strip-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.home .flag-strip-pause {
+  min-width: 92px;
+}
+
+.flag-strip-window {
+  min-height: 74px;
+  padding: 6px 0;
+  overflow: hidden;
+}
+
+.flag-strip-track {
+  display: flex;
+  width: max-content;
+  animation: flag-strip-drift 60s linear infinite;
+}
+
+.flag-strip-track.is-paused,
+.flag-strip-track:hover,
+.flag-strip-track:focus-within {
+  animation-play-state: paused;
+}
+
+/* Equal spacing after every flag keeps each copy exactly half the track. */
+.flag-strip-set {
+  display: flex;
+  flex: none;
+}
+
+.flag-strip-flag {
+  flex: none;
+  min-width: 60px;
+  margin-right: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.flag-strip-flag img {
+  width: auto;
+  height: 60px;
+}
+
+@keyframes flag-strip-drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flag-strip-track {
+    animation: none;
+  }
+
+  .flag-strip-window {
+    overflow-x: auto;
+  }
+
+  .flag-strip-set[aria-hidden],
+  .home .flag-strip-pause {
+    display: none;
+  }
+}
+
+.home-how {
+  padding-top: 80px;
+}
+
+.home-how ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 32px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-how li {
+  padding-top: 16px;
+  border-top: 1.5px solid var(--ink);
+}
+
+.home-how h3 {
+  margin-bottom: 8px;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.home-about {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.home-about p {
+  max-width: 680px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.home-footer {
+  padding: 64px 0 32px;
+  background: var(--ink);
+  color: white;
+}
+
+.home-footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px 48px;
+}
+
+.home-footer-text {
+  flex: 1 1 460px;
+  min-width: 0;
+}
+
+.home .home-footer-text p {
+  margin-top: 12px;
+  color: #d5e9f1;
+  font-size: 20px;
+}
+
+.home-footer .home-actions a {
+  color: white;
+}
+
+.home .home-copyright {
+  margin-top: 56px;
+  color: #c3ced3;
+  font-family: var(--mono);
+  font-size: 15px;
+}

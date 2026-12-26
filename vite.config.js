@@ -7,7 +7,7 @@ process.env.VITE_SITE_URL ??= 'https://prolegoma.com';
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '',
+  base: '/', // absolute, so assets also load from /flags/
   plugins: [react()],
   server: {
     proxy: {

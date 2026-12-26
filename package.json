@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && mkdir -p dist/flags && cp dist/index.html dist/flags/index.html",
     "lint": "eslint .",
     "preview": "vite preview",
     "build:ui": "rm -rf dist && npm run build",
