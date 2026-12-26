@@ -3,7 +3,12 @@ import NavDropdown from 'react-bootstrap/NavDropdown';
 import ClickableImageElement from './ClickableImageElement';
 import HireBanner from './HireBanner';
 import { countryKey, countryName, flagAlt, flagUrl } from '../utils/country';
-import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
+import {
+  ALDRICH_TARGET,
+  ALDRICH_URL,
+  RAG_EXPLORER_TARGET,
+  RAG_EXPLORER_URL,
+} from '../utils/projects';
 
 const CountriesLine = ({
   countries,
@@ -18,9 +23,9 @@ const CountriesLine = ({
   onContactClick,
 }) => {
   const handleSelect = (eventKey) => {
-    if (eventKey === '1.1') window.open(ALDRICH_URL, '_1-1');
+    if (eventKey === '1.1') window.open(ALDRICH_URL, ALDRICH_TARGET);
     else if (eventKey === '1.2') {
-      window.open(RAG_EXPLORER_URL, '_1-2');
+      window.open(RAG_EXPLORER_URL, RAG_EXPLORER_TARGET);
     } else if (eventKey === '2') {
       onAboutClick();
     } else if (eventKey === '3') {

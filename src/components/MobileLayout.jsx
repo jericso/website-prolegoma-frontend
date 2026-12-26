@@ -3,13 +3,22 @@ import Nav from 'react-bootstrap/Nav';
 import NavDropdown from 'react-bootstrap/NavDropdown';
 import HireBanner from './HireBanner';
 import { countryKey, countryName, flagAlt, flagUrl } from '../utils/country';
-import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
+import {
+  ALDRICH_TARGET,
+  ALDRICH_URL,
+  RAG_EXPLORER_TARGET,
+  RAG_EXPLORER_URL,
+} from '../utils/projects';
 
 const FLAG_COUNT = 11;
 
 const PROJECTS = [
-  { title: '2200 Aldrich', url: ALDRICH_URL },
-  { title: "Minard's War and Peace", url: RAG_EXPLORER_URL },
+  { title: '2200 Aldrich', url: ALDRICH_URL, target: ALDRICH_TARGET },
+  {
+    title: "Minard's War and Peace",
+    url: RAG_EXPLORER_URL,
+    target: RAG_EXPLORER_TARGET,
+  },
 ];
 
 const MobileLayout = ({
@@ -21,13 +30,8 @@ const MobileLayout = ({
   onRetry,
 }) => {
   const renderLinks = (links) =>
-    links.map(({ title, url }) => (
-      <NavDropdown.Item
-        key={url}
-        href={url}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+    links.map(({ title, url, target }) => (
+      <NavDropdown.Item key={url} href={url} target={target}>
         {title}
       </NavDropdown.Item>
     ));

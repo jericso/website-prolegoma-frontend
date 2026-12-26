@@ -1,5 +1,10 @@
 import Button from 'react-bootstrap/Button';
-import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
+import {
+  ALDRICH_TARGET,
+  ALDRICH_URL,
+  RAG_EXPLORER_TARGET,
+  RAG_EXPLORER_URL,
+} from '../utils/projects';
 
 const HireBanner = ({ onAboutClick }) => (
   <aside className="hire-banner">
@@ -19,8 +24,7 @@ const HireBanner = ({ onAboutClick }) => (
         variant="outline-dark"
         size="sm"
         href={ALDRICH_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+        target={ALDRICH_TARGET}
       >
         2200 Aldrich
       </Button>
@@ -28,8 +32,7 @@ const HireBanner = ({ onAboutClick }) => (
         variant="outline-dark"
         size="sm"
         href={RAG_EXPLORER_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+        target={RAG_EXPLORER_TARGET}
       >
         Minard&apos;s War and Peace
       </Button>

@@ -1,6 +1,11 @@
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
-import { ALDRICH_URL, RAG_EXPLORER_URL } from '../utils/projects';
+import {
+  ALDRICH_TARGET,
+  ALDRICH_URL,
+  RAG_EXPLORER_TARGET,
+  RAG_EXPLORER_URL,
+} from '../utils/projects';
 
 const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
   return (
@@ -17,7 +22,7 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
         <p className="mb-2">Two flagship systems:</p>
         <ul>
           <li className="mb-2">
-            <a href={ALDRICH_URL} target="_blank" rel="noopener noreferrer">
+            <a href={ALDRICH_URL} target={ALDRICH_TARGET}>
               2200 Aldrich
             </a>
             : Live hardware RTSP-to-Web streaming via MediaMTX, an isolated
@@ -27,8 +32,7 @@ const AboutDialog = ({ showAbout, onClose, onContactClick }) => {
           <li>
             <a
               href={RAG_EXPLORER_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={RAG_EXPLORER_TARGET}
             >
               Minard&apos;s War and Peace
             </a>
