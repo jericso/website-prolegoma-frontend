@@ -60,7 +60,7 @@
 }
 
 .home-top {
-  background: linear-gradient(white, lightblue);
+  background: linear-gradient(white, lightblue calc(100% - 80px), white);
 }
 
 .home-header {
@@ -126,7 +126,7 @@
   font-size: 17px;
 }
 
-/* The buoy floats on the line between the blue and the white. */
+/* The buoy floats where the blue fades to white. */
 .home-logo {
   position: relative;
   flex: 0 1 auto;
