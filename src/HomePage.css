@@ -231,6 +231,19 @@
   margin-top: auto;
 }
 
+/* On phones, the code links share a line below the demo button. */
+@media (max-width: 599px) {
+  .home-card-actions {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    justify-items: start;
+  }
+
+  .home-card-actions .home-button {
+    grid-column: 1 / -1;
+  }
+}
+
 .flag-strip {
   margin-top: 64px;
   padding: 28px 0;
